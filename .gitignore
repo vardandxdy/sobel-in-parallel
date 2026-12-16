@@ -1,0 +1,4 @@
+/sobel
+/output.*
+/video/
+.DS_Store
